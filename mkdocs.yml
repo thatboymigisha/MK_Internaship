@@ -1,0 +1,12 @@
+site_name: My Portfolio
+theme: 
+  name: material
+  palette:
+    scheme: slate
+    primary: blue
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Projects: projects.md
+  - Contact: contact.md
